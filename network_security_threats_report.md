@@ -101,6 +101,6 @@ Network security threats continue to evolve as technology advances. DoS attacks,
 
 ## Author
 
-Aditya Kharade
+Abhijit More
 
 Oasis Infobyte Cybersecurity Internship
